@@ -43,7 +43,6 @@ It was developed, containerized, and deployed through multiple stages — demons
   <img src="https://github.com/user-attachments/assets/51c29772-e2fd-4cff-a00b-13e9834f6978" alt="manage py" width="19%" />
 </p>
 
-
 ⚙️ **Stage 2 – Manual Deploy on Localhost**
 
 **Highlights:**
@@ -51,9 +50,11 @@ It was developed, containerized, and deployed through multiple stages — demons
 - Verified CRUD functionality of To-Do items.
 - Ensured smooth UI and backend interaction.
 📷 **Screenshots:**
-<img width="1918" height="1020" alt="venv and runserver" src="https://github.com/user-attachments/assets/6637af70-d3bf-4e99-a9e8-06752d2e366c" />
-<img width="1915" height="967" alt="landing page" src="https://github.com/user-attachments/assets/6212dc59-ff6d-4045-b84c-aa90232528a4" />
-<img width="1552" height="538" alt="add-complete task" src="https://github.com/user-attachments/assets/aacdf7e1-3ddd-4958-ae9d-887bca71cd63" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6637af70-d3bf-4e99-a9e8-06752d2e366c" alt="venv and runserver" width="30%" />
+  <img src="https://github.com/user-attachments/assets/6212dc59-ff6d-4045-b84c-aa90232528a4" alt="landing page" width="30%" />
+  <img src="https://github.com/user-attachments/assets/aacdf7e1-3ddd-4958-ae9d-887bca71cd63" alt="add-complete task" width="30%" />
+</p>
 
 🐳 **Stage 3 – Docker Deploy on AWS EC2 Instance**
 
@@ -63,10 +64,12 @@ It was developed, containerized, and deployed through multiple stages — demons
 - Verified that the app runs via EC2 public IP in the browser.
 
 📷 **Screenshots:**
-<img width="1918" height="1078" alt="1 Manual Deploy" src="https://github.com/user-attachments/assets/61454752-883e-4153-a56e-7c0ff15beaee" />
-<img width="767" height="247" alt="2 vi Dockerfile" src="https://github.com/user-attachments/assets/2bfc1ea3-f49f-4910-a49e-b790d8527954" />
-<img width="1918" height="1017" alt="3 Docker deploy" src="https://github.com/user-attachments/assets/5a4bf7a8-875f-4efc-b74c-b2e106bfc203" />
-<img width="1335" height="127" alt="docker ps" src="https://github.com/user-attachments/assets/33c597f4-36de-4f22-87a1-6fc6c32e3493" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/61454752-883e-4153-a56e-7c0ff15beaee" alt="1 Manual Deploy" width="24%" />
+  <img src="https://github.com/user-attachments/assets/2bfc1ea3-f49f-4910-a49e-b790d8527954" alt="2 vi Dockerfile" width="24%" />
+  <img src="https://github.com/user-attachments/assets/5a4bf7a8-875f-4efc-b74c-b2e106bfc203" alt="3 Docker deploy" width="24%" />
+  <img src="https://github.com/user-attachments/assets/33c597f4-36de-4f22-87a1-6fc6c32e3493" alt="docker ps" width="24%" />
+</p>
 
 ⚡ **Stage 4 – Jenkins Deploy on EC2 Instance**
 
@@ -75,17 +78,19 @@ It was developed, containerized, and deployed through multiple stages — demons
 - Set up Jenkins job to pull code, build Docker image, and deploy automatically.
 - Achieved successful build and verified running container.
 **📷 Screenshots:**
-<img width="1918" height="1013" alt="Jenkins Deploy" src="https://github.com/user-attachments/assets/bb9f1fde-f145-4ca1-9bfd-eeaa6eb373b2" />
+<img width="50%" height="1013" alt="Jenkins Deploy" src="https://github.com/user-attachments/assets/bb9f1fde-f145-4ca1-9bfd-eeaa6eb373b2" />
 
 **Supporting Images:**
 These images support and illustrate different stages of the project.
-<img width="812" height="351" alt="01-Project file tree" src="https://github.com/user-attachments/assets/a0deb190-80c4-45b8-8eb1-242037bee9ea" />
-<img width="767" height="247" alt="02-Dockerfile" src="https://github.com/user-attachments/assets/4239548d-e7e5-4332-a6be-2bd357529a62" />
-<img width="1918" height="1016" alt="03-Jenkins build success" src="https://github.com/user-attachments/assets/6d7dcfdc-9ca1-4834-9e92-15f30acfbc05" />
-<img width="1415" height="246" alt="04-docker-ps" src="https://github.com/user-attachments/assets/f515fc06-22db-4ff7-b468-40453222a69e" />
-<img width="1918" height="1013" alt="05-App home page" src="https://github.com/user-attachments/assets/db4fd5ca-4142-482c-81ab-9337c76a6de8" />
-<img width="1918" height="971" alt="06-Django-Admin" src="https://github.com/user-attachments/assets/a74d3377-693b-4a9f-aefe-28dce5e3549c" />
-<img width="1918" height="1001" alt="07-Github repo " src="https://github.com/user-attachments/assets/fe058858-8e6e-4d95-94d8-5c7af0aa339a" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a0deb190-80c4-45b8-8eb1-242037bee9ea" alt="01-Project file tree" width="14%" />
+  <img src="https://github.com/user-attachments/assets/4239548d-e7e5-4332-a6be-2bd357529a62" alt="02-Dockerfile" width="14%" />
+  <img src="https://github.com/user-attachments/assets/6d7dcfdc-9ca1-4834-9e92-15f30acfbc05" alt="03-Jenkins build success" width="14%" />
+  <img src="https://github.com/user-attachments/assets/f515fc06-22db-4ff7-b468-40453222a69e" alt="04-docker-ps" width="14%" />
+  <img src="https://github.com/user-attachments/assets/db4fd5ca-4142-482c-81ab-9337c76a6de8" alt="05-App home page" width="14%" />
+  <img src="https://github.com/user-attachments/assets/a74d3377-693b-4a9f-aefe-28dce5e3549c" alt="06-Django-Admin" width="14%" />
+  <img src="https://github.com/user-attachments/assets/fe058858-8e6e-4d95-94d8-5c7af0aa339a" alt="07-Github repo" width="14%" />
+</p>
 
 ---
 
