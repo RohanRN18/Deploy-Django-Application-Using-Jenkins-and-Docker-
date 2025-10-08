@@ -36,14 +36,13 @@ It was developed, containerized, and deployed through multiple stages — demons
 - Ignored unnecessary files using .gitignore.
 📷 **Screenshots:**
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/af0db6ea-10d6-410e-ae3d-1acda4cd468b" alt="Django To Do App" width="30%" />
-  <img alt="requirements txt" src="https://github.com/user-attachments/assets/3cc95dce-8417-41b5-8709-c4c7faaaf162" width="30%" />
-  <img alt="gitignore" src="https://github.com/user-attachments/assets/886f7261-4611-4585-8d0d-6d11fc4f245c width="30%" />
+  <img src="https://github.com/user-attachments/assets/31d79728-6b63-4f9f-ab27-ad856817f71b" alt="Django To Do App" width="19%" />
+  <img src="https://github.com/user-attachments/assets/39cb2071-65aa-43d7-b8c4-5d609b2e23bb" alt="gitignore" width="19%" />
+  <img src="https://github.com/user-attachments/assets/bb9d0149-f68b-4a91-ac27-ab7333f4db3b" alt="requirements txt" width="19%" />
+  <img src="https://github.com/user-attachments/assets/8990243d-2485-4dd8-bcea-6f8b6a3b8f72" alt="todo" width="19%" />
+  <img src="https://github.com/user-attachments/assets/51c29772-e2fd-4cff-a00b-13e9834f6978" alt="manage py" width="19%" />
 </p>
-<p align="center">
-  <img alt="todo" src="https://github.com/user-attachments/assets/873b4067-1bed-43cc-b8b6-246cc53d3b69" width="30%" />
-  <img alt="manage py" src="https://github.com/user-attachments/assets/dc4c05da-0689-4466-9acf-5fd2a0574e34" width="30%" />
-</p>
+
 
 ⚙️ **Stage 2 – Manual Deploy on Localhost**
 
