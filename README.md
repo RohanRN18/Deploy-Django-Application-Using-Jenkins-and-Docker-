@@ -99,22 +99,22 @@ These images support and illustrate different stages of the project.
 
 **1. Local Deployment**
 
-**Activate environment**
+**a) Activate environment**
  - python3 -m venv venv
  - source venv/bin/activate
 
-**Install dependencies**
+**b) Install dependencies**
  - pip install -r requirements.txt
 
-**Run the Django server**
+**c) Run the Django server**
  - python manage.py runserver
 
 **2. Docker Deployment**
 
-**Build Docker image**
+**a) Build Docker image**
  - docker build -t django-todo .
 
-**Run container**
+**b) Run container**
  - docker run -d -p 8000:8000 django-todo
 
 **3. Jenkins Deployment**
