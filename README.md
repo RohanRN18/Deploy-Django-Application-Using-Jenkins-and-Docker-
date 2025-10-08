@@ -109,14 +109,14 @@ These images support and illustrate different stages of the project.
  - python manage.py runserver
 
 **2. Docker Deployment**
-# Build Docker image
+Build Docker image
  - docker build -t django-todo .
 
-# Run container
+Run container
  - docker run -d -p 8000:8000 django-todo
 
 **3. Jenkins Deployment**
-# Jenkins pipeline sample
+Jenkins pipeline sample
  - git pull origin main
  - docker build -t django-todo .
  - docker stop todo || true
