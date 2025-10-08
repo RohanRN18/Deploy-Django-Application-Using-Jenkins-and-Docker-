@@ -98,6 +98,7 @@ These images support and illustrate different stages of the project.
 📌 **Deployment Workflow**
 
 **1. Local Deployment**
+
 **Activate environment**
  - python3 -m venv venv
  - source venv/bin/activate
@@ -109,6 +110,7 @@ These images support and illustrate different stages of the project.
  - python manage.py runserver
 
 **2. Docker Deployment**
+
 **Build Docker image**
  - docker build -t django-todo .
 
@@ -116,6 +118,7 @@ These images support and illustrate different stages of the project.
  - docker run -d -p 8000:8000 django-todo
 
 **3. Jenkins Deployment**
+
 **Jenkins pipeline sample**
  - git pull origin main
  - docker build -t django-todo .
