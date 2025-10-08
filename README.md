@@ -80,7 +80,8 @@ It was developed, containerized, and deployed through multiple stages — demons
 **📷 Screenshots:**
 <img width="50%" height="1013" alt="Jenkins Deploy" src="https://github.com/user-attachments/assets/bb9f1fde-f145-4ca1-9bfd-eeaa6eb373b2" />
 
-**Supporting Images:**
+
+📌 **Supporting Images:**
 These images support and illustrate different stages of the project.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a0deb190-80c4-45b8-8eb1-242037bee9ea" alt="01-Project file tree" width="14%" />
@@ -97,30 +98,30 @@ These images support and illustrate different stages of the project.
 📌 **Deployment Workflow**
 
 **1. Local Deployment**
-# Activate environment
-python3 -m venv venv
-source venv/bin/activate
+**Activate environment**
+ - python3 -m venv venv
+ - source venv/bin/activate
 
-# Install dependencies
-pip install -r requirements.txt
+**Install dependencies**
+ - pip install -r requirements.txt
 
-# Run the Django server
-python manage.py runserver
+**Run the Django server**
+ - python manage.py runserver
 
 **2. Docker Deployment**
 # Build Docker image
-docker build -t django-todo .
+ - docker build -t django-todo .
 
 # Run container
-docker run -d -p 8000:8000 django-todo
+ - docker run -d -p 8000:8000 django-todo
 
 **3. Jenkins Deployment**
 # Jenkins pipeline sample
-git pull origin main
-docker build -t django-todo .
-docker stop todo || true
-docker rm todo || true
-docker run -d -p 8000:8000 --name todo django-todo
+ - git pull origin main
+ - docker build -t django-todo .
+ - docker stop todo || true
+ - docker rm todo || true
+ - docker run -d -p 8000:8000 --name todo django-todo
 
 ---
 
