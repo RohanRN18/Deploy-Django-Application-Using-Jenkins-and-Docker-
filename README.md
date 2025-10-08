@@ -126,7 +126,10 @@ Jenkins pipeline sample
 ---
 
 📌 **Architecture Flow**
+
 <img width="1302" height="567" alt="Flowchart" src="https://github.com/user-attachments/assets/67880244-fe3a-49d7-a2b9-a0c16d277367" />
+
+---
 
 📌 **Author**
 **Rohan Nannware**
