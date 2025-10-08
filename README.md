@@ -35,11 +35,15 @@ It was developed, containerized, and deployed through multiple stages — demons
 - Added dependencies to requirements.txt.
 - Ignored unnecessary files using .gitignore.
 📷 **Screenshots:**
-<img width="1117" height="533" alt="Django To Do App" src="https://github.com/user-attachments/assets/af0db6ea-10d6-410e-ae3d-1acda4cd468b" />
-<img width="1008" height="862" alt="gitignore" src="https://github.com/user-attachments/assets/886f7261-4611-4585-8d0d-6d11fc4f245c" />
-<img width="696" height="307" alt="requirements txt" src="https://github.com/user-attachments/assets/3cc95dce-8417-41b5-8709-c4c7faaaf162" />
-<img width="947" height="497" alt="todo" src="https://github.com/user-attachments/assets/873b4067-1bed-43cc-b8b6-246cc53d3b69" />
-<img width="1502" height="762" alt="manage py" src="https://github.com/user-attachments/assets/dc4c05da-0689-4466-9acf-5fd2a0574e34" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/af0db6ea-10d6-410e-ae3d-1acda4cd468b" alt="Django To Do App" width="30%" />
+  <img alt="requirements txt" src="https://github.com/user-attachments/assets/3cc95dce-8417-41b5-8709-c4c7faaaf162" width="30%" />
+  <img alt="gitignore" src="https://github.com/user-attachments/assets/886f7261-4611-4585-8d0d-6d11fc4f245c width="30%" />
+</p>
+<p align="center">
+  <img alt="todo" src="https://github.com/user-attachments/assets/873b4067-1bed-43cc-b8b6-246cc53d3b69" width="30%" />
+  <img alt="manage py" src="https://github.com/user-attachments/assets/dc4c05da-0689-4466-9acf-5fd2a0574e34" width="30%" />
+</p>
 
 ⚙️ **Stage 2 – Manual Deploy on Localhost**
 
